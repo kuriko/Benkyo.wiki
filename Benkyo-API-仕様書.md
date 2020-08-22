@@ -125,7 +125,7 @@
   },
   "data": [
     {
-	  "user_id": "12345"
+      "user_id": "12345"
       "message_id": "1234567890",
       "content": "おはよう！",
       "post_date": "2020/08/27 9:00:00 JST",
