@@ -5,7 +5,7 @@
 - ユーザー名：benkyo
 
 # ER図
-![image](https://user-images.githubusercontent.com/5752457/90965317-fec0d600-e501-11ea-8b66-1ce06059f449.png)
+![image](https://user-images.githubusercontent.com/5752457/90965334-362f8280-e502-11ea-99b8-65661b5df2b8.png)
 
 # テーブル
 ## user
