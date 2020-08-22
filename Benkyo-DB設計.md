@@ -1,6 +1,6 @@
 # 概要
 - データベースの種類：PostgreSQL  
-- ホスト、ポート：ec2-12-345-67-89.compute-1.amazonaws.com:5432  
+- ホスト、ポート：ec2-12-345-67-89.ｂｅｎｋｙｏ.amazonaws.com:5432  
 - データベース名：benkyo  
 - ユーザー名：benkyo
 
