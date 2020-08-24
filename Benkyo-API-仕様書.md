@@ -7,8 +7,8 @@
 
 | PATH | 説明 | HTTPメソッド |
 | ------------- | ------------- | ------------- |
-| /authenticate | ログイン | POST |
-| /authenticate | ログアウト | DELETE |
+| /login | ログイン | POST |
+| /logout | ログアウト | GET |
 | /message | メッセージ投稿 | POST |
 | /${message_id}/message | メッセージへのリプライ投稿 | POST |
 | /${user_id}/messages | メッセージ一覧の取得 | GET |
