@@ -128,8 +128,8 @@
       "user_id": "12345"
       "message_id": "1234567890",
       "content": "おはよう！",
-      "post_date": "2020/08/27 9:00:00 JST",
-	　　"attachment_mime": "image/png",
+      "post_date": "2020-08-27T9:00:00+0900",
+      "attachment_mime": "image/png",
       "attachment_url":"https://cdn.abc.com/7485ccd663185ffb8fe0b53807d87787"
     }
   ],
