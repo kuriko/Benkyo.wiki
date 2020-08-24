@@ -10,9 +10,9 @@
 | /login | ログイン | POST |
 | /logout | ログアウト | GET |
 | /message | メッセージ投稿 | POST |
+| /timeline | タイムラインの取得 | GET |
 | /messages/${message_id}/message | メッセージへのリプライ投稿 | POST |
 | /users/${user_id}/messages | メッセージ一覧の取得 | GET |
-| /timeline | タイムラインの取得 | GET |
 | ・・・ | ・・・ | ・・・ |
 
 # 共通エラーレスポンス
